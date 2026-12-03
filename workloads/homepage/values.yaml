@@ -91,6 +91,9 @@ config:
 
   bookmarks:
     - Projects:
+        - Portfolio:
+            - abbr: PP
+              href: https://mmrajput.github.io/project-portfolio/
         - Kubernetes Platform Foundation:
             - abbr: K8S
               href: https://mmrajput.github.io/project-portfolio/projects/k8s-platform-foundation/
