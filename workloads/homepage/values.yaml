@@ -91,14 +91,18 @@ config:
 
   bookmarks:
     - Projects:
-        - Kubernetes Single-cluster Platform:
+        - Kubernetes Platform Foundation:
             - abbr: K8S
-              href: https://mmrajput.github.io/project-portfolio/homelab/kubernetes-platform-foundation/
+              href: https://mmrajput.github.io/project-portfolio/projects/k8s-platform-foundation/
               description: Active
-        - Kubernetes Multi-cluster Platform:
+        - Kubernetes Platform Production:
             - abbr: K8S
-              href: https://mmrajput.github.io/project-portfolio/homelab/kubernetes-multi-cluster/
-              description: Planned    
+              href: https://mmrajput.github.io/project-portfolio/projects/k8s-platform-production/
+              description: Planned
+        - Azure Platform Engineering:
+            - abbr: AZ
+              href: https://mmrajput.github.io/project-portfolio/projects/azure-platform-engineering/
+              description: Planned
     - External:
         - GitHub:
             - abbr: GH
